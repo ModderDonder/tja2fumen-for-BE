@@ -52,19 +52,6 @@ To convert a `.tja` file to `.bin`, download `tja2fumen-for-BE.exe` and run:
 tja2fumen-for-BE.exe "file.tja"
 ```
 
-### Decoding fumen charts in Python scripts
-
-To inspect the structure of `.bin` or `.tja` files, run:
-
-Bash
-
-```shell
-pip install tja2fumen-for-BE
-```
-
-> [!NOTE]
-> For Python API usage, see upstream's [Decoding fumen charts in Python scripts](https://github.com/vivaria/tja2fumen/tree/main#decoding-fumen-charts-in-python-scripts). I haven't tested it in this environment, so I can't confirm whether it works as expected.
-
 ## TJA Support
 
 TJA support is identical to upstream `tja2fumen`. See [TJA Support](https://github.com/vivaria/tja2fumen/tree/main#tja-support) for details.

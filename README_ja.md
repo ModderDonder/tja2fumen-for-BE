@@ -50,17 +50,6 @@
 tja2fumen-for-BE.exe "file.tja"
 ```
 
-### Pythonスクリプトで譜面を解読する
-
-`.bin` ファイルや `.tja` ファイルの構造を調べたい場合は、以下を実行してください。
-
-```shell
-pip install tja2fumen-for-BE
-```
-
-> [!NOTE]
-> Python API の使用方法に関しては本家の [Decoding fumen charts in Python scripts](https://github.com/vivaria/tja2fumen/tree/main#decoding-fumen-charts-in-python-scripts) をご覧ください。動作確認を行っていないため、正常に動作するかは不明です。
-
 ## TJAのサポート
 
 TJA のサポートに関しては本家 `tja2fumen` の内容と全く変わりません。`tja2fumen` の [TJA Support](https://github.com/vivaria/tja2fumen/tree/main#tja-support) をご覧ください。
